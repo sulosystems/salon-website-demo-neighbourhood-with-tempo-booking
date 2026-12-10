@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maple Street Hair &amp; Beauty — Cuts, colour, makeup &amp; waxing</title>
+<meta name="description" content="Your neighbourhood salon on Maple Street. Cuts, colour, makeup and waxing. Book online in 30 seconds, or just walk in.">
+<meta name="theme-color" content="#fff8ef">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="01-storefront.webp">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="bar">Walk-ins welcome · Open today until <span id="close-time">7 pm</span> · <a href="tel:+15550143300">(555) 014 3300</a></div>
+
+<header class="nav">
+  <a class="logo" href="#top" aria-label="Maple Street Hair and Beauty, home"><span class="logo__mark">M</span><span class="logo__text">Maple Street<small>Hair &amp; Beauty</small></span></a>
+  <nav class="nav__links" aria-label="Primary">
+    <a href="#services">Services</a>
+    <a href="#team">Team</a>
+    <a href="#reviews">Reviews</a>
+    <a href="#visit">Visit</a>
+  </nav>
+  <button class="btn btn--small" type="button" data-tempo-open>Book online</button>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="hero__copy">
+      <p class="chips"><span class="chip chip--star">★ 4.9 <em>· 380 reviews</em></span><span class="chip">Walk-ins welcome</span></p>
+      <h1>Good hair,<br><span>no fuss.</span></h1>
+      <p class="hero__sub">Cuts, colour, makeup and waxing on Maple Street. Friendly people, fair prices, and an online booking page that takes thirty seconds.</p>
+      <div class="hero__actions">
+        <button class="btn" type="button" data-tempo-open>Book online</button>
+        <a class="btn btn--ghost" href="tel:+15550143300">Call (555) 014 3300</a>
+      </div>
+      <p class="hero__next" id="next-free" hidden></p>
+    </div>
+    <div class="hero__photo">
+      <img src="01-storefront.webp" alt="The Maple Street Hair and Beauty storefront with its green awning" width="1920" height="1080" fetchpriority="high">
+      <div class="sticker">Open since 2011</div>
+    </div>
+  </section>
+
+  <section class="strip" aria-label="Why people come back">
+    <div><b>Same-day</b><span>appointments most days</span></div>
+    <div><b>Fair</b><span>prices, listed upfront</span></div>
+    <div><b>Free</b><span>reschedule up to 24 hours ahead</span></div>
+    <div><b>Text</b><span>reminders so you never forget</span></div>
+  </section>
+
+  <section class="section" id="services">
+    <div class="section__head">
+      <p class="kicker">What we do</p>
+      <h2>Pick it, book it, done.</h2>
+      <p class="lede">Tap any service to see the next open times and grab one.</p>
+    </div>
+    <div class="tabs" role="tablist" aria-label="Service categories" id="tabs"></div>
+    <div class="cards" id="cards"></div>
+  </section>
+
+  <section class="section section--gallery" id="inside">
+    <div class="section__head">
+      <p class="kicker">Come on in</p>
+      <h2>Easy, bright and comfortable.</h2>
+    </div>
+    <div class="bento">
+      <figure class="b1"><img src="02-interior.webp" alt="Inside the salon, four chairs by the front window" loading="lazy"></figure>
+      <figure class="b2"><img src="03-cutting.webp" alt="A stylist cutting a client's hair while they chat" loading="lazy"></figure>
+      <figure class="b3"><img src="04-colour.webp" alt="Colour being applied to roots" loading="lazy"></figure>
+      <figure class="b4"><img src="05-makeup.webp" alt="A makeup artist doing natural everyday makeup" loading="lazy"></figure>
+      <figure class="b5"><img src="06-wax-room.webp" alt="Our clean, private waxing room" loading="lazy"></figure>
+      <figure class="b6"><img src="08-fresh-cut.webp" alt="A happy client checking out his fresh cut in the mirror" loading="lazy"></figure>
+    </div>
+  </section>
+
+  <section class="section split" id="team">
+    <figure class="split__photo"><img src="07-team.webp" alt="The Maple Street team laughing together" loading="lazy"></figure>
+    <div class="split__copy">
+      <p class="kicker">The team</p>
+      <h2>Neighbours first, stylists second.</h2>
+      <p class="lede">Most of our regulars live within ten minutes of the shop. We know your name, we remember how you like it, and we will tell you honestly what will and will not work.</p>
+      <ul class="people">
+        <li><b>Marisol</b><span>Owner · cuts &amp; colour</span></li>
+        <li><b>Dev</b><span>Barbering · fades &amp; beards</span></li>
+        <li><b>Chloe</b><span>Makeup &amp; brows</span></li>
+        <li><b>Ana</b><span>Waxing &amp; skin</span></li>
+      </ul>
+      <button class="btn" type="button" data-tempo-open>Book with us</button>
+    </div>
+  </section>
+
+  <section class="section" id="reviews">
+    <div class="section__head">
+      <p class="kicker">Kind words</p>
+      <h2>Regulars say it best.</h2>
+    </div>
+    <div class="reviews">
+      <figure class="review"><p class="stars" aria-label="5 stars">★★★★★</p><blockquote>“Booked at 8 am, in the chair by noon. Best cut I have had in years and nobody tried to upsell me.”</blockquote><figcaption>Jordan M.</figcaption></figure>
+      <figure class="review"><p class="stars" aria-label="5 stars">★★★★★</p><blockquote>“Chloe did my makeup for my sister's wedding and it lasted all day. The reminder text the day before was a nice touch.”</blockquote><figcaption>Priya S.</figcaption></figure>
+      <figure class="review"><p class="stars" aria-label="5 stars">★★★★★</p><blockquote>“Clean, quick, and the prices are on the website. Ana made waxing way less awkward than I expected.”</blockquote><figcaption>Taylor B.</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="section visit" id="visit">
+    <div class="visit__card">
+      <div>
+        <p class="kicker">Visit us</p>
+        <h2>418 Maple Street</h2>
+        <p class="lede">Two doors down from the bakery. Street parking out front, and the 14 bus stops at the corner.</p>
+        <dl class="hours" id="hours"></dl>
+        <p class="contact"><a href="tel:+15550143300">(555) 014 3300</a> · <a href="mailto:hello@maplestreet.example">hello@maplestreet.example</a></p>
+      </div>
+      <div class="visit__book">
+        <p class="visit__title">Book in 30 seconds</p>
+        <p>Choose a service, pick a time, and you are done. No account, no app, no phone tag.</p>
+        <button class="btn btn--block" type="button" data-tempo-open>Choose a time</button>
+        <p class="by">Online booking by <a href="https://tempo.sulosystems.com" target="_blank" rel="noopener">Tempo</a></p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <span>© <span id="year">2026</span> Maple Street Hair &amp; Beauty</span>
+  <span class="foot__demo">Demo site by <a href="https://sulosystems.com" target="_blank" rel="noopener">Sulo Systems</a> · bookings by <a href="https://tempo.sulosystems.com" target="_blank" rel="noopener">Tempo</a></span>
+</footer>
+
+<div class="mobile-book"><button class="btn btn--block" type="button" data-tempo-open>Book online</button></div>
+<div class="toasts" aria-live="polite"></div>
+
+<script src="main.js" defer></script>
+</body>
+</html>
